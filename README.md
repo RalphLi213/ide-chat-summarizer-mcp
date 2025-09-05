@@ -11,6 +11,7 @@ This MCP server transforms chat conversations into structured summaries and save
 ### 🔧 Tools
 - **`summarize_chat`**: Summarize chat history and save as markdown
   - Supports different summary styles (brief, detailed, bullet_points)
+  - **NEW**: Smart code detection and preservation of final solutions
   - **NEW**: Options for handling large histories (include_full_history, create_separate_full_history)
   - Auto-generates timestamped filenames
   - Custom titles for better organization
@@ -207,6 +208,28 @@ Summaries are saved to your configured notes directory (default: `~/Documents/Ch
 - Main topics as bullets
 - Easy to scan
 - Action-oriented
+
+## 💻 **Smart Code Detection**
+
+The summarizer automatically detects and preserves important code from your conversations:
+
+### **🎯 What It Detects:**
+- **Code blocks** (```language ... ```)
+- **Inline code** (`code`)
+- **Final solutions** - Code that appears near keywords like "final", "solution", "working", "complete"
+- **Late-conversation code** - Code blocks in the last 30% of the conversation (likely to be solutions)
+
+### **🔍 How It Works:**
+1. **Scans conversation** for all code blocks and inline code
+2. **Identifies final solutions** using context analysis and position weighting
+3. **Preserves in summary** with proper syntax highlighting
+4. **Organizes by importance** - Final solutions first, then other code snippets
+
+### **📋 What You Get:**
+- **💻 Final Code Solutions** section with working code
+- **📝 Code Snippets** section with relevant code examples  
+- **Language detection** and proper syntax highlighting
+- **Context preservation** - knows which code is the final answer
 
 ## 🔧 Client Integration
 
