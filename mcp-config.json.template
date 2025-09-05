@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ide-chat-summarizer": {
+      "command": "uv",
+      "args": ["run", "python", "main.py"],
+      "cwd": "/path/to/your/ide-chat-summarizer-mcp",
+      "env": {
+        "CHAT_NOTES_DIR": "/optional/path/to/your/notes/directory"
+      }
+    }
+  }
+}
