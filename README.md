@@ -2,6 +2,10 @@
 
 A [Model Context Protocol (MCP)](https://github.com/modelcontextprotocol/python-sdk) server designed for IDE users to summarize chat conversations with AI and automatically store them as organized markdown files in your notes directory. Perfect for VS Code, Cursor, and Visual Studio users.
 
+<a href="https://glama.ai/mcp/servers/@RalphLi213/ide-chat-summarizer-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@RalphLi213/ide-chat-summarizer-mcp/badge" alt="IDE Chat Summarizer MCP server" />
+</a>
+
 ## 🎯 Purpose
 
 This MCP server transforms chat conversations into structured summaries and saves them to your configured notes directory (default: `~/Documents/ChatSummaries`) for easy reference and organization. Perfect for keeping track of important discussions, decisions, and insights from your AI conversations.
